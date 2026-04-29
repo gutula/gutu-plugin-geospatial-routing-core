@@ -1,5 +1,11 @@
-// Cross-plugin exports go here. Other plugins import via "@gutu-plugin/geospatial-routing-core".
-// TODO: re-export action callables + types when behavioral
-// implementation lands. See gutu-plugin-entitlements-core/lib/index.ts
-// for the pattern.
-export {};
+/** Cross-plugin API surface for geospatial-routing-core. */
+export {
+  serviceAreaCreate, serviceAreaContains,
+  geofenceCreate, pointCreate,
+  routePlan, etaEstimate, distanceMatrixCompute,
+  isServiceable, haversine, pointInPolygon,
+  ServiceAreaCreateSchema, ServiceAreaContainsSchema,
+  GeofenceCreateSchema, PointCreateSchema,
+  RoutePlanSchema, EtaEstimateSchema, DistanceMatrixComputeSchema,
+  type CommandResult,
+} from "../actions";
