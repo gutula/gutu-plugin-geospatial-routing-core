@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/geospatial-routing-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/geospatial-routing-core/src/host-plugin/index.ts"
+  }
+}
